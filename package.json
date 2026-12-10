@@ -1,6 +1,6 @@
 {
   "name": "i-have-a-cat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Blocks keyboard-walking cats before your AI coding agent spends a single token. Zero-dependency prompt-submit hook for Claude Code, Cursor, Codex, Gemini CLI, Windsurf, Cline, Kiro, Qwen Code and Factory Droid.",
   "bin": {
     "i-have-a-cat": "bin/cli.cjs"

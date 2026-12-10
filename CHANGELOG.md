@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2
+
+- `uninstall` now removes the `.ihaveacat/` line that `--personal` added to `.git/info/exclude`.
+- A shared install after a `--personal` one takes that line out too, so `.ihaveacat/` can be committed.
+- `--personal` marks its line with a `# I have a cat (--personal)` comment, and never adds it twice.
+
 ## 0.1.1 — first litter
 
 First public release on npm. (0.1.0 went through npm's staged-publish queue late and has the same code.)

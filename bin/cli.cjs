@@ -219,17 +219,9 @@ function init(cwd, opts) {
       if (run(a, () => a.install(project, launcher, opts))) { ok(a.name + (n === 'claude' && opts.personal ? ' (personal: .claude/settings.local.json)' : '')); if (a.note) info(a.note); }
     }
     if (opts.personal) {
-      // keep the guard out of git without touching the shared .gitignore
-      const ex = path.join(project, '.git', 'info', 'exclude');
-      try {
-        let cur = '';
-        try { cur = fs.readFileSync(ex, 'utf8'); } catch {}
-        if (fs.existsSync(path.dirname(path.dirname(ex))) && !cur.includes('.ihaveacat/')) {
-          fs.mkdirSync(path.dirname(ex), { recursive: true });
-          fs.appendFileSync(ex, '\n.ihaveacat/\n');
-        }
-      } catch {}
+      if (setExclude(project, true)) info('.ihaveacat/ is hidden from git via .git/info/exclude');
     } else {
+      setExclude(project, false); // a shared install must be visible to git, even after an earlier --personal one
       info('commit .ihaveacat/ and the hook files to protect your whole team (or reinstall with --personal)');
     }
     const dupes = names.filter((n) => AGENTS[n].global && hasOurHook(AGENTS[n].global()));
@@ -251,6 +243,27 @@ function commandsIn(o, out = []) {
 }
 const hasOurHook = (f) => { try { return fs.readFileSync(f, 'utf8').includes(MARK); } catch { return false; } };
 
+// --personal hides .ihaveacat/ from git in .git/info/exclude (never the shared .gitignore).
+// on=false takes our lines back out; other lines are left exactly as they are.
+const EXCLUDE_TAG = '# I have a cat (--personal)';
+function setExclude(project, on) {
+  const ex = path.join(project, '.git', 'info', 'exclude');
+  try {
+    if (!fs.existsSync(path.join(project, '.git'))) return false;
+    let cur = '';
+    try { cur = fs.readFileSync(ex, 'utf8'); } catch {}
+    // 0.1.0/0.1.1 wrote a bare ".ihaveacat/" line without the tag, so that exact line is ours too
+    const kept = cur.split('\n').filter((l) => l !== EXCLUDE_TAG && l !== '.ihaveacat/');
+    let next = kept.join('\n').replace(/\n{3,}/g, '\n\n').replace(/\n+$/, '\n');
+    if (next === '\n') next = '';
+    if (on) next = next.replace(/\n*$/, '\n') + `${EXCLUDE_TAG}\n.ihaveacat/\n`;
+    if (next === cur) return false;
+    fs.mkdirSync(path.dirname(ex), { recursive: true });
+    fs.writeFileSync(ex, next);
+    return true;
+  } catch { return false; }
+}
+
 function uninstall(cwd, opts) {
   const project = opts.global ? os.homedir() : findProjectRoot(cwd);
   for (const a of Object.values(AGENTS)) {
@@ -263,6 +276,7 @@ function uninstall(cwd, opts) {
   }
   const dir = path.join(project, '.ihaveacat');
   if (fs.existsSync(dir)) { fs.rmSync(dir, { recursive: true }); ok('removed .ihaveacat/'); }
+  if (!opts.global && setExclude(project, false)) ok('removed .ihaveacat/ from .git/info/exclude');
 }
 // A hook file we emptied ({} or Cursor's {"version":1,"hooks":{}}) is deleted.
 function dropIfEmpty(f) {
