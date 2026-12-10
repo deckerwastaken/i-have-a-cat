@@ -1,0 +1,22 @@
+{
+  "name": "i-have-a-cat",
+  "version": "0.1.0",
+  "description": "Blocks keyboard-walking cats before your AI coding agent spends a single token. Zero-dependency prompt-submit hook for Claude Code, Cursor, Codex, Gemini CLI, Windsurf, Cline, Kiro, Qwen Code and Factory Droid.",
+  "bin": {
+    "i-have-a-cat": "bin/cli.cjs"
+  },
+  "main": "src/guard.cjs",
+  "files": ["bin", "src", "README.md", "LICENSE", "NOTICE", "TRADEMARKS.md"],
+  "scripts": {
+    "test": "node test/run.cjs",
+    "fp-scan": "node scripts/fp-scan.cjs",
+    "build:bigrams": "node scripts/build-bigrams.cjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["cat", "claude-code", "cursor", "codex", "gemini-cli", "windsurf", "cline", "kiro", "hooks", "ai-agent", "tokens", "llm", "keyboard", "gibberish", "prompt-guard"],
+  "license": "Apache-2.0",
+  "author": "decker",
+  "repository": { "type": "git", "url": "git+https://github.com/deckerwastaken/i-have-a-cat.git" },
+  "homepage": "https://github.com/deckerwastaken/i-have-a-cat#readme",
+  "bugs": "https://github.com/deckerwastaken/i-have-a-cat/issues"
+}

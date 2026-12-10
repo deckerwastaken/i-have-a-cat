@@ -1,0 +1,5 @@
+node_modules/
+.ihaveacat/stats.json
+src/stats.json
+.DS_Store
+_private/

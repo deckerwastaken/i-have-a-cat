@@ -1,0 +1,17 @@
+name: "🙋 It blocked something I typed"
+description: A real human prompt was blocked.
+labels: [false-positive]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: The prompt that was blocked
+      description: Remove anything secret first.
+      render: text
+    validations: { required: true }
+  - type: input
+    id: reason
+    attributes: { label: 'The "why:" line from the block message' }
+  - type: input
+    id: agent
+    attributes: { label: "Agent" }

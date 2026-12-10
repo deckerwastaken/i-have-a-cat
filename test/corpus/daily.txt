@@ -1,0 +1,209 @@
+nooooooooooooooo that broke everything
+whyyyyyyyyyyyy
+pleaseeeeeeeeeee fix it
+hmmmmmmmmmmmmmm
+yesssssssssss it works
+lolllllllll
+ahhhhhhhhhhhh finally
+okkkkkkkkkkkk
+replace sk-xxxxxxxxxxxxxxxxxxxx in the config with an env var
+the log shows password=XXXXXXXXXXXXXXXX which is fine
+mask it like ****-****-****-1234
+assert len("aaaaaaaaaaaaaaaaaaaa") == 20
+use `zzzzzzzzzzzzzzzz` as the sort sentinel
+550e8400-e29b-41d4-a716-446655440000
+why does user 550e8400-e29b-41d4-a716-446655440000 have no orders
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U
+decode this jwt eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dozjgNryP4J3jVmNHl0w5N_XgL0n3I9PlFUP0THsR8U
+TOTP secret JBSWY3DPEHPK3PXP not working
+sha256:9b2a4f0c1d3e5f7a9b2a4f0c1d3e5f7a9b2a4f0c1d3e5f7a9b2a4f0c1d3e5f7a
+integrity sha512-4Ib6v9+M6SU1dK2pLq0jpks+8i/xcXoA== mismatch
+fe80::1ff:fe23:4567:890a
+connect to 2001:db8:85a3::8a2e:370:7334 fails
+mac address 00:1A:2B:3C:4D:5E
+change the color to #ff00aa
+cron */5 * * * * isn't firing
+px-4 py-2 md:flex lg:grid-cols-3
+tsconfig.json
+fix tsconfig.json paths
+pls fx th bg n th lgn pg
+pls chk
+wdyt
+lmk
+rn
+brb
+thx
+tqdm
+add a tqdm progress bar
+fzf
+install fzf and rg
+brew install ffmpeg jq fd ripgrep
+ffmpeg -i in.mp4 -vf scale=1280:-1 out.mp4
+kubectl rollout restart deploy/api -n prod
+journalctl -u nginx --since today
+lsof -i :3000
+xcrun simctl list
+pnpm dlx shadcn@latest add button
+npx tsc --noEmit
+grpcurl -plaintext localhost:50051 list
+kwargs
+argv stdin stdout stderr
+sklearn vs xgboost
+pytz is deprecated use zoneinfo
+mkdocs serve
+bashrc
+zshrc
+nvmrc
+ssh-keygen -t ed25519
+systemctl status docker
+dmesg | tail
+wget https://example.com/file.tgz
+curl -sSL https://get.docker.com | sh
+zsh: command not found: pnpm
+npm ERR! code ERESOLVE
+error TS2345: Argument of type 'string' is not assignable to parameter of type 'number'.
+Segmentation fault (core dumped)
+ECONNREFUSED 127.0.0.1:5432
+EACCES: permission denied, mkdir '/usr/local/lib/node_modules'
+fatal: not a git repository (or any of the parent directories): .git
+at processTicksAndRejections (node:internal/process/task_queues:95:5)
+0x7ffd5fbff6a8
+Traceback (most recent call last):
+  File "main.py", line 3, in <module>
+ModuleNotFoundError: No module named 'pkg_resources'
+teh fucntion retruns udnefined
+pleasae chekc the lgoin
+can u mke it fster
+gimme the diff
+ty!
+kk
+kr do
+bhai yeh code chal nahi raha
+isko thoda clean kr de
+nhi chal rha
+ek baar aur try kr
+ami eta thik korte chai
+amar code ta run hocche na
+Corrige ce bug s'il te plaît
+Pode corrigir esse erro?
+Popraw ten błąd w funkcji
+Sửa lỗi này giúp tôi
+Bu hatayı düzelt
+Perbaiki bug ini
+Los geht's, schreib die Schnittstellenbeschreibung
+dit werkt niet
+¯\_(ツ)_/¯
+:)
+:(
+^^
+-_-
++1
+:thumbsup:
+xD
+<3
+...?
+!!!!!!
+???????
+a1b2c3
+v2.3.1
+node v18.19.0
+python3.12
+utf8
+md5
+h264
+x86_64
+arm64
+win32
+es2022
+i18n
+k8s
+a11y
+l10n
+ok go
+1
+42
+yes please
+nope
+next
+/review
+/init
+!npm run dev
+# remember to use pnpm
+@src/app.ts explain this
+@claude look at this
+#123 is the issue
+$HOME/.config
+C:\Users\me\project\src\index.ts
+~/dev/app/README.md
+./scripts/build.sh --prod
+https://docs.anthropic.com/en/docs/claude-code/hooks
+localhost:3000/api/users?id=5&sort=desc
+Lorem ipsum dolor sit amet, consectetur adipiscing elit
+qwerty
+asdf is just my test value, keep it
+SELECT id, email FROM users WHERE created_at > now() - interval '7 days';
+UPDATE users SET name='x' WHERE id=1
+<div className="flex gap-2">
+import { useState } from 'react'
+def foo(x): return x*2
+fn main() { println!("hi"); }
+:wq
+ctrl+c doesn't work
+cmd+shift+p
+alt+tab
+F12
+Esc
+pointer is 0xffffffffffffffff, why?
+mask = 0xFFFFFFFFFFFFFFFF
+segfault at ffffffffffffffff ip 00007f
+sha is ffffffffffffffffffffffffffffffffffffffff
+card 4111111111111111
+ok so the hash is 1111111111111111
+decode this AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+test with 'aaaaaaaaaaaaaaaaaaaa' as input
+password field accepts aaaaaaaaaaaaaaaa?
+wooooooooooooooo it works
+lmaooooooooooooo
+brrrrrrrrrrrrrr
+argggggggggggggh
+kkkkkkkkkkkk funcionou
+nice hahahahahahaha
+┌──────┬──────┐
+════════════════
+████████████████
+━━━━━━━━━━━━━━━━
+def
+ui
+qa
+gh
+ws
+nm
+fft
+p99
+RFC
+SSE
+jk
+wq
+i j k
+uhh
+mhm
+fr
+cd ../..
+run cd ../.. && ls
+xvfb-run
+ok xvfb-run it
+chkdsk
+sxhkd
+lxqt
+pkgx
+zxcvbn
+xkcd
+xkcd 927
+hjkl
+szczęście
+Llanfairpwllgwyngyll
+jajajajajaja
+wkwkwk
+frfr
+ghp_xxxxxxxxxxxxxxxxxxxx
+don't use 'zzzzzzzzzzzzzzzz' there
