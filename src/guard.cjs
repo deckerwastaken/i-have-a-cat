@@ -176,6 +176,8 @@ function detect(input, opts = {}) {
     .map((x) => (codeMode ? x.replace(/^'+|'+$/g, '') : x))
     .filter(Boolean);
   const ptsNeeded = codeMode ? 4 : 3;
+  // a resting paw on a letter or mash key (not x: redactions like sk-xxxxxxxx)
+  const heldRe = new RegExp('([a-wyz;\'\\[\\]\\\\,{}])\\1{' + (T.run - 1) + ',}');
 
   // Gate 6: tiny prompts. A false positive here costs the human 1-3 keystrokes,
   // so we can be aggressive: block if every key is next to the previous one.
@@ -218,7 +220,11 @@ function detect(input, opts = {}) {
     const digitsAndLetters = /\d/.test(keys) && /[a-z]/.test(keys);
     const mashSymbols = /[;'\[\]\\=]/.test(keys);
     const lettersOnly = /^[a-z]+[.,!?:)'"]*$/.test(keys);
+    // Gate 2 leaves a minority paw-rest run to this vote: a held key glued to an
+    // already-odd token ("oiikl...kl;;;;;;;;;;;;") is a cat. Emphasis was excused above.
+    const held = heldRe.test(low) && (pts >= 2 || adj >= 0.5) && !isEmphasis(low.replace(/(.)\1+/g, '$1'), pos); // "argggggggggggggh"
     const isCat =
+      held ||
       (adj >= 0.7 && keys.length >= 6 && (!lettersOnly || surprise >= 3)) ||
       (adj >= 0.95 && keys.length >= 7 && surprise >= 2.8) ||
       (adj >= 0.9 && keys.length >= 4 && digitsAndLetters) ||
