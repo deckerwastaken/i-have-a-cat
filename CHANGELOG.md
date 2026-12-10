@@ -1,6 +1,8 @@
 # Changelog
 
-## 0.1.0 — first litter
+## 0.1.1 — first litter
+
+First public release on npm (0.1.0 got stuck in npm's staged-publish queue and was never released).
 
 - Zero-dependency detector: autorepeat runs, symbol mash, keyboard-path adjacency, character-bigram surprise, code/URL/hash masking, non-Latin pass-through.
 - Installer for Claude Code, Cursor, Codex CLI, Gemini CLI, Windsurf/Devin Local, Cline, Kiro, Qwen Code and Factory Droid.
