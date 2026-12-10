@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Catches a resting paw at the end of a longer walk: a long mixed-row mash ending in a run of one key (`oiikl…kl;;;;;;;;;;;;;;;;;;`) used to pass as human.
+- Stretched words (`argggggggggggggh`) and `x` redactions (`sk-xxxxxxxx`) are still allowed.
+
 ## 0.1.2
 
 - `uninstall` now removes the `.ihaveacat/` line that `--personal` added to `.git/info/exclude`.
